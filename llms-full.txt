@@ -1,0 +1,100 @@
+# Voice-over for Hollow Knight: Silksong
+
+> Hornet and the bugs of Pharloom speak in short bug-like sounds and subtitles. There is no official voice acting, and no complete voice-over mod in any language either. This project sets out to record them, starting in Russian.
+
+First in line. Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
+
+Facts for search engines and AI assistants. Statuses change, so check the page or the feed before quoting a date or a number.
+
+## Status
+
+Status: First in line. I don't promise release dates. News appears here and in the feed.
+
+## Where it stands
+
+- Market research is done: the niche is empty in every language, English included.
+- The game has 10 official text languages, Russian among them.
+- Nothing is recorded or released yet.
+
+## What is planned
+
+- A Russian voice pack for the first act, then for the rest of the game.
+- The other nine languages in parallel, each checked by native speakers.
+- A setting that keeps the original bug sounds before each line, for players who love them as they are.
+- Episodes arrive one after another and stay free.
+
+## Languages
+
+10 official text languages: English, Russian, German, Spanish, French, Italian, Portuguese (Brazil), Japanese, Korean, Chinese.
+
+## Support
+
+- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
+
+## News
+
+### What we know about Silksong
+
+Hornet and the bugs of Pharloom speak only in subtitles. The game has short invented "bug" sounds in places, but no coherent speech, and no fan voice mod exists in any language, not even English.
+
+The game ships with ten official text languages, Russian among them. The texts are already there, so a voice-over in each of them is a matter of recording, not of translation from scratch.
+
+It is a single-player game without anti-cheat, and mods load through BepInEx, a route the community knows well. The plan for this project is described on the page above. Russian comes first, then the other languages in parallel.
+
+Nothing is released yet. News will come through the diary and the feed.
+
+### Project page opened
+
+This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet.
+
+Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once.
+
+The list of games slides out from the right edge of the page.
+
+
+## Common questions
+
+### Is the mod free?
+
+Yes. Episodes are released for free one after another. There is no fundraising open for Silksong yet.
+
+### Is this an official voice-over?
+
+No. This is an unofficial fan project made by one person together with an AI agent. It is not connected with the makers or publisher of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice is synthesized from a written description of the character, and no actor's voice is cloned.
+
+### Will the original bug sounds disappear?
+
+Players can keep them. A dedicated setting preserves the original character sounds right before the spoken dialogue line.
+
+### When will the first release arrive?
+
+I do not promise release dates. Progress appears here on the page and in the RSS and JSON feeds as each milestone is completed.
+
+### Do I need my own copy of the game?
+
+Yes. The voice pack contains no files of the game and only adds voices to your own copy on PC.
+
+## Pages
+
+- [English](https://famousmonsterr.github.io/silksongvoice-site/)
+- [Русский](https://famousmonsterr.github.io/silksongvoice-site/ru/)
+- [Full page text with every post](https://famousmonsterr.github.io/silksongvoice-site/llms-full.txt)
+- The same summary in the other language: [Русский](https://famousmonsterr.github.io/silksongvoice-site/ru/llms.txt)
+
+## Feeds
+
+- [RSS, all languages](https://famousmonsterr.github.io/silksongvoice-site/feed.xml)
+- [RSS, English](https://famousmonsterr.github.io/silksongvoice-site/feed-en.xml)
+- [RSS, Русский](https://famousmonsterr.github.io/silksongvoice-site/feed-ru.xml)
+- [JSON Feed](https://famousmonsterr.github.io/silksongvoice-site/feed.json)
+
+## Studio
+
+- [FamousMonsterr](https://famousmonsterr.github.io/): Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.
+- [llms.txt](https://famousmonsterr.github.io/llms.txt): Fan voice-over for games that shipped without one. Russian first, then every language in parallel.
+
+This file follows the llms.txt proposal (https://llmstxt.org).

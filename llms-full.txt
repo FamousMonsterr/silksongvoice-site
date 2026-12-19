@@ -30,9 +30,19 @@ Status: First in line. I don't promise release dates. News appears here and in t
 ## Support
 
 - [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations, and the fundraiser is open on Boosty. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
-- There is no separate goal for this game on Boosty yet. Donations support the studio as a whole.
+- This game has an open goal on Boosty: 80,000 roubles for the whole voice-over.
 
 ## News
+
+### Silksong gets its own goal
+
+Hollow Knight: Silksong has a goal of its own on Boosty: 80,000 roubles for the whole voice-over, the same sum as for the other games in line.
+
+Tales of the Shire is collected language by language, 10,000 roubles per language. Adventure Time has no goal: its Russian voice-over was made without a fundraiser.
+
+The mod will be free. A subscription on Boosty is support only, with no closed materials and no early access.
+
+All voices are synthesized from written descriptions of the characters. No actor's voice is used or cloned.
 
 ### What we know about Silksong
 
@@ -57,7 +67,7 @@ The list of games slides out from the right edge of the page.
 
 ### Is the mod free?
 
-Yes. Episodes are released for free one after another. The studio's fundraiser is open on Boosty, and Silksong has no goal of its own there yet.
+Yes. Episodes are released for free one after another. The studio's fundraiser is open on Boosty, and Silksong has a goal of its own there.
 
 ### Is this an official voice-over?
 

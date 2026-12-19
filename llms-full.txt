@@ -78,6 +78,14 @@ I do not promise release dates. Progress appears here on the page and in the RSS
 
 Yes. The voice pack contains no files of the game and only adds voices to your own copy on PC.
 
+### Does Hollow Knight: Silksong have voice acting?
+
+No. Hornet and the bugs of Pharloom speak in short bug-like sounds and subtitles. There is no complete voice-over mod in any language either.
+
+### Is there a Russian voice-over mod for Hollow Knight: Silksong?
+
+Not yet. FamousMonsterr is making one. Nothing is recorded or released yet. The first release is a Russian voice pack for the first act, and the other nine languages follow in parallel.
+
 ## Pages
 
 - [English](https://famousmonsterr.github.io/silksongvoice-site/)

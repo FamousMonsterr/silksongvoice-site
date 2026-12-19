@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1924"/>
+      <stop offset="56%" stop-color="#1b2d3f"/>
+      <stop offset="100%" stop-color="#0f1a22"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#5d899d" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0f1924" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eed89d"/>
+      <stop offset="60%" stop-color="#be9b52"/>
+      <stop offset="100%" stop-color="#7c6330"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#697783"/>
+      <stop offset="40%" stop-color="#e3ebef"/>
+      <stop offset="75%" stop-color="#9aa8b3"/>
+      <stop offset="100%" stop-color="#56636e"/>
+    </linearGradient>
+    <linearGradient id="silkSpool" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#681228"/>
+      <stop offset="42%" stop-color="#cf3457"/>
+      <stop offset="72%" stop-color="#a12040"/>
+      <stop offset="100%" stop-color="#550f21"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#topGlow)"/>
+
+  <!-- Arched alcove framing -->
+  <path d="M0,0 H800 V500 H0 Z M92,500 V268 C92,126 244,50 400,24 C556,50 708,126 708,268 V500 Z" fill="#0d161f" fill-rule="evenodd" opacity="0.88"/>
+  <path d="M116,482 V272 C116,144 256,70 400,46 C544,70 684,144 684,272 V482" fill="none" stroke="url(#brass)" stroke-width="1.4" opacity="0.72"/>
+  <path d="M132,482 V278 C132,160 264,88 400,66 C536,88 668,160 668,278 V482" fill="none" stroke="#9aa7b2" stroke-width="0.9" opacity="0.44"/>
+  <polygon points="400,34 411,50 400,66 389,50" fill="#13202c" stroke="url(#brass)" stroke-width="1.3"/>
+
+  <!-- Subtle hanging moss -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M212,92 C210,130 215,158 212,188" stroke="#476e56" stroke-width="3.6"/>
+    <path d="M588,92 C590,132 584,162 588,194" stroke="#3b5e48" stroke-width="3.8"/>
+    <path d="M312,68 C314,96 310,118 313,138" stroke="#5d876a" stroke-width="2.4"/>
+    <path d="M488,68 C486,98 490,120 487,140" stroke="#5d876a" stroke-width="2.4"/>
+  </g>
+
+  <!-- Mossy carved stone shelf -->
+  <rect x="116" y="366" width="568" height="24" rx="4" fill="#20323f" stroke="#566977" stroke-width="1"/>
+  <rect x="134" y="390" width="532" height="16" fill="#14222c"/>
+  <path d="M126,368 Q174,352 224,368 Q260,378 292,366 Q248,386 196,380 Q154,376 126,382 Z" fill="#466e55"/>
+  <path d="M532,366 Q584,350 638,368 Q664,374 684,366 Q652,386 600,380 Q562,374 532,380 Z" fill="#3a5e48"/>
+  <path d="M168,374 C166,400 172,416 170,434" fill="none" stroke="#4a7459" stroke-width="3" stroke-linecap="round"/>
+  <path d="M622,374 C624,398 618,412 621,428" fill="none" stroke="#4a7459" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Five distinct spools / vessels along the shelf -->
+  <!-- Spool 1: slender silver bob -->
+  <g transform="translate(186,256)">
+    <rect x="-18" y="0" width="36" height="96" rx="3" fill="url(#silkSpool)"/>
+    <line x1="-18" y1="22" x2="18" y2="22" stroke="#851732" stroke-width="1"/>
+    <line x1="-18" y1="42" x2="18" y2="42" stroke="#851732" stroke-width="1"/>
+    <line x1="-18" y1="62" x2="18" y2="62" stroke="#851732" stroke-width="1"/>
+    <rect x="-26" y="-12" width="52" height="14" rx="4" fill="url(#silver)"/>
+    <rect x="-26" y="96" width="52" height="14" rx="4" fill="url(#silver)"/>
+    <circle cx="0" cy="-22" r="5" fill="#182735" stroke="url(#brass)" stroke-width="1.4"/>
+  </g>
+
+  <!-- Spool 2: brass chime vessel -->
+  <g transform="translate(292,282)">
+    <rect x="-22" y="0" width="44" height="70" rx="4" fill="#2d4f4a" stroke="#6d998d" stroke-width="1"/>
+    <rect x="-22" y="16" width="44" height="36" fill="url(#silkSpool)" opacity="0.82"/>
+    <rect x="-30" y="-11" width="60" height="12" rx="4" fill="url(#brass)"/>
+    <rect x="-30" y="70" width="60" height="14" rx="4" fill="url(#brass)"/>
+    <polygon points="0,-29 8,-18 0,-10 -8,-18" fill="url(#brass)"/>
+  </g>
+
+  <!-- Spool 3: center grand crimson bobbin -->
+  <g transform="translate(400,214)">
+    <rect x="-28" y="0" width="56" height="138" rx="4" fill="url(#silkSpool)"/>
+    <g stroke="#ff9db3" stroke-width="0.9" opacity="0.45">
+      <line x1="-26" y1="18" x2="26" y2="24"/>
+      <line x1="-26" y1="36" x2="26" y2="42"/>
+      <line x1="-26" y1="54" x2="26" y2="60"/>
+      <line x1="-26" y1="72" x2="26" y2="78"/>
+      <line x1="-26" y1="90" x2="26" y2="96"/>
+      <line x1="-26" y1="108" x2="26" y2="114"/>
+    </g>
+    <rect x="-38" y="-14" width="76" height="15" rx="5" fill="url(#brass)"/>
+    <rect x="-38" y="138" width="76" height="14" rx="5" fill="url(#brass)"/>
+    <!-- Finial needle crest -->
+    <line x1="0" y1="-14" x2="0" y2="-52" stroke="url(#silver)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="-54" r="5" fill="#cf3457" filter="url(#glow)"/>
+  </g>
+
+  <!-- Spool 4: tall narrow steel spool -->
+  <g transform="translate(508,266)">
+    <rect x="-17" y="0" width="34" height="86" rx="3" fill="url(#silkSpool)"/>
+    <rect x="-25" y="-11" width="50" height="12" rx="4" fill="url(#silver)"/>
+    <rect x="-25" y="86" width="50" height="14" rx="4" fill="url(#silver)"/>
+    <line x1="0" y1="-11" x2="0" y2="-30" stroke="url(#brass)" stroke-width="2"/>
+    <circle cx="0" cy="-32" r="4" fill="url(#brass)"/>
+  </g>
+
+  <!-- Spool 5: squat bell spool -->
+  <g transform="translate(612,292)">
+    <path d="M-26,74 C-26,34 -18,0 0,0 C18,0 26,34 26,74 Z" fill="url(#silver)"/>
+    <rect x="-20" y="34" width="40" height="18" rx="2" fill="url(#silkSpool)"/>
+    <rect x="-32" y="62" width="64" height="12" rx="4" fill="url(#brass)"/>
+    <circle cx="0" cy="-10" r="6" fill="url(#brass)"/>
+  </g>
+
+  <!-- Continuous crimson thread linking all five voices -->
+  <path d="M120,308 C144,308 158,288 186,288 C222,288 242,332 292,318 C332,306 346,248 400,254 C452,260 462,312 508,302 C548,294 568,332 612,332 C642,332 662,308 688,298" fill="none" stroke="#cf3457" stroke-width="4" opacity="0.45" filter="url(#glow)"/>
+  <path d="M120,308 C144,308 158,288 186,288 C222,288 242,332 292,318 C332,306 346,248 400,254 C452,260 462,312 508,302 C548,294 568,332 612,332 C642,332 662,308 688,298" fill="none" stroke="#ff7c99" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Subtle drifting motes -->
+  <g fill="#cdece2" opacity="0.72" filter="url(#glow)">
+    <circle cx="240" cy="186" r="2.2"/>
+    <circle cx="332" cy="144" r="1.8"/>
+    <circle cx="468" cy="146" r="2"/>
+    <circle cx="560" cy="184" r="2.2"/>
+    <circle cx="152" cy="240" r="1.6"/>
+    <circle cx="652" cy="242" r="1.6"/>
+  </g>
+</svg>

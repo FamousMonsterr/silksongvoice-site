@@ -6,11 +6,25 @@
 <atom:link href="https://famousmonsterr.github.io/silksongvoice-site/feed-en.xml" rel="self" type="application/rss+xml"/>
 <description>Hornet and the bugs of Pharloom speak in short bug-like sounds and subtitles. There is no official voice acting, and no complete voice-over mod in any language either. This project sets out to record them, starting in Russian.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:07:18 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:silksong</category>
 <category>ai-generated</category>
 <category>fan-mod</category>
+<item>
+<title>What we know about Silksong</title>
+<link>https://famousmonsterr.github.io/silksongvoice-site/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/silksong/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:silksong</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Hornet and the bugs of Pharloom speak only in subtitles. The game has short invented &amp;quot;bug&amp;quot; sounds in places, but no coherent speech, and no fan voice mod exists in any language, not even English. The game ships with ten official text languages, Russian among them. The texts are already there, so a voice-over in each of them is a matter of recording, not of translation from scratch. It is a single-player game without anti-cheat, and mods load through BepInEx, a route the community knows well. The plan for this project is described on the page above. Russian comes first, then the other languages in parallel. Nothing is released yet. News will come through the diary and the feed.</description>
+<content:encoded><![CDATA[<p>Hornet and the bugs of Pharloom speak only in subtitles. The game has short invented &quot;bug&quot; sounds in places, but no coherent speech, and no fan voice mod exists in any language, not even English. The game ships with ten official text languages, Russian among them. The texts are already there, so a voice-over in each of them is a matter of recording, not of translation from scratch. It is a single-player game without anti-cheat, and mods load through BepInEx, a route the community knows well. The plan for this project is described on the page above. Russian comes first, then the other languages in parallel. Nothing is released yet. News will come through the diary and the feed.</p>]]></content:encoded>
+</item>
 <item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/silksongvoice-site/#post-page-opened-en</link>
